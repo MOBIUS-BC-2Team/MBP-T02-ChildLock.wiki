@@ -15,7 +15,9 @@ href 적용 방법
 <div markdown="1">
 
 - [김동찬](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki)
-- [박소희](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki)
+- 박소희
+  - [전자식 차일드 락 시스템 사용자 요구사항 분석](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/1%EC%A3%BC%EC%B0%A8_%EB%B0%95%EC%86%8C%ED%9D%AC_%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D)
+  - [Github 기능 조사](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/1%EC%A3%BC%EC%B0%A8_%EB%B0%95%EC%86%8C%ED%9D%AC_Github-%EA%B8%B0%EB%8A%A5-%EC%A1%B0%EC%82%AC)
 - [윤영태](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/1%EC%A3%BC%EC%B0%A8-%EC%9C%A4%EC%98%81%ED%83%9C-%EC%A1%B0%EC%82%AC-%EC%9E%90%EB%A3%8C)
 - [이여규](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/1주차_이여규)
 - [한지윤](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki)
