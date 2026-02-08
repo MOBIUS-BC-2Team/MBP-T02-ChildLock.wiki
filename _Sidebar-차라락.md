@@ -4,7 +4,8 @@ href 적용 방법
 1. 
 [Link Subtitle](Full Link)
 
-2. [[NameOfWikiPage|Link Subtitle]]
+2. 
+[[NameOfWikiPage|Link Subtitle]]
 -->
 
 <!-- 아래부터 편집 -->
