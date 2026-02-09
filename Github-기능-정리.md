@@ -1,6 +1,7 @@
 # 1. 목적  
 
 본 문서는 ISO 26262 기반 자동차 소프트웨어 개발 프로젝트 수행 시 요구되는 형상 관리(Configuration Management), 변경 관리(Change Management), 추적성(Traceability), 검증 증적 관리(Verification Evidence) 를 만족하기 위해 형상 관리 및 협업 도구인 GitHub 의 핵심 기능(Issue, Wiki, Pull Request, Actions)을 어떻게 활용할 것인지 정의한다.
+
 ---
 # 2. ISO 26262 관점에서 GitHub 활용 개요
 ISO 26262 요구 영역 | GitHub 기능 | 활용 목적
