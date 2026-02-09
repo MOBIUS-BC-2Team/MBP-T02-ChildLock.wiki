@@ -25,6 +25,7 @@ href 적용 방법
   - [Github 기능 조사](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/1%EC%A3%BC%EC%B0%A8_%EC%9D%B4%EC%97%AC%EA%B7%9C_Github%EA%B8%B0%EB%8A%A5%EC%A1%B0%EC%82%AC)
 - 한지윤
   - [전자식 차일드 락 사용자 요구사항 분석](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/%EC%A0%84%EC%9E%90%EC%8B%9D-%EC%B0%A8%EC%9D%BC%EB%93%9C%EB%9D%BD-%EC%8B%9C%EC%8A%A4%ED%85%9C)
+  - [Github 기능 조사](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/Github-%EA%B8%B0%EB%8A%A5-%EC%A0%95%EB%A6%AC)
 
 </div>
 </details>
