@@ -11,6 +11,7 @@ href 적용 방법
 <!-- 아래부터 편집 -->
 ### 1주차 과제
 [[System_Benchmark_and_Analysys|System_Benchmark_and_Analysys]]
+[[GitHub_Feature_research|GitHub_Feature_Research]]
 
 ### 주차 별 개인 자료 조사
 
