@@ -32,4 +32,4 @@
 * 뒷좌석 도어는 여전히 열리지 않는 '잠금' 상태여야 한다.
 
 ### 7. 시퀀스 다이어그램 (Sequence Diagram)
-![UC-03 시퀀스 다이어그램][(https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/blob/main/doc/uml_diagram/UC03_Sequence_Diagram_%EC%9D%B4%EC%97%AC%EA%B7%9C.png?raw=true)](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/blob/main/doc/uml_diagram/UC03_Sequence_Diagram_%EC%9D%B4%EC%97%AC%EA%B7%9C.png?raw=true)
+https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/blob/main/doc/uml_diagram/UC03_Sequence_Diagram_%EC%9D%B4%EC%97%AC%EA%B7%9C.png?raw=true
