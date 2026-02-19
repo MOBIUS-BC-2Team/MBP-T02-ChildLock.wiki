@@ -11,7 +11,7 @@ href 적용 방법
 <!-- 아래부터 편집 -->
 ### 1주차 과제
 [[System_Benchmark_and_Analysys|System_Benchmark_and_Analysys]]
-[[GitHub_Feature_research|GitHub_Feature_Research]]
+[[GitHub_Feature_Research|GitHub_Feature_Research]]
 
 ### 주차 별 개인 자료 조사
 
@@ -30,6 +30,19 @@ href 적용 방법
 - 한지윤
   - [전자식 차일드 락 사용자 요구사항 분석](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/%EC%A0%84%EC%9E%90%EC%8B%9D-%EC%B0%A8%EC%9D%BC%EB%93%9C%EB%9D%BD-%EC%8B%9C%EC%8A%A4%ED%85%9C)
   - [Github 기능 조사](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/Github-%EA%B8%B0%EB%8A%A5-%EC%A0%95%EB%A6%AC)
+
+</div>
+</details>
+
+<details>
+<summary> 2주차 </summary>
+<div markdown="1">
+
+- 김동찬
+- [박소희](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/2%EC%A3%BC%EC%B0%A8_%EB%B0%95%EC%86%8C%ED%9D%AC_SwRS_Software-Requirement-Specification)
+- 윤영태
+- 이여규
+- 한지윤
 
 </div>
 </details>
