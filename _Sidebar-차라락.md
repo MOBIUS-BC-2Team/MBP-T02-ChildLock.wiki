@@ -40,8 +40,8 @@ href 적용 방법
 
 - 김동찬
 - [박소희](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/2%EC%A3%BC%EC%B0%A8_%EB%B0%95%EC%86%8C%ED%9D%AC_SwRS_Software-Requirement-Specification)
-- 윤영태
-- 이여규
+- [윤영태](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/2%EC%A3%BC%EC%B0%A8_%EC%9C%A4%EC%98%81%ED%83%9C_Usecase_Description)
+- [이여규](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/SwRW_Software-Requirement-Specification_leeyeogyu)
 - 한지윤
 
 </div>
