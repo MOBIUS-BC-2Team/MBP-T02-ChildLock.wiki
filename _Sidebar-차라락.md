@@ -13,6 +13,9 @@ href 적용 방법
 [[System_Benchmark_and_Analysys|System_Benchmark_and_Analysys]]
 [[GitHub_Feature_Research|GitHub_Feature_Research]]
 
+### 2주차 과제
+[[SwRS(Software Requirement Specification)|SwRS_Software Requirement Specification]]
+
 ### 주차 별 개인 자료 조사
 
 <details>
