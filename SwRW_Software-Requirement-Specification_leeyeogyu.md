@@ -1,6 +1,8 @@
-##🎯 시스템 통합 Usecase Diagram
+## 🎯 시스템 통합 Usecase Diagram
 전자식 차일드 락 시스템의 전체 기능(UC01~UC05)과 외부 시스템(센서, 제어기) 간의 상호작용을 정의한 최상위 유스케이스 다이어그램입니다.
+
 https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/blob/main/doc/uml_diagram/USECASE_DIAGRAM.png?raw=true
+
 
 
 ## UC-03. 정차 후 하차 시 SEA 위험 감지 및 잠금 유지 (Safe Exit Assist)
