@@ -14,7 +14,7 @@ href 적용 방법
 [[GitHub_Feature_Research|GitHub_Feature_Research]]
 
 ### 2주차 과제
-[[SwRS(Software Requirement Specification)|SwRS_Software Requirement Specification]]
+[[SwRS_Software Requirement Specification|SwRS(Software Requirement Specification)]]
 
 ### 주차 별 개인 자료 조사
 
