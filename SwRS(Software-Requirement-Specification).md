@@ -1,7 +1,11 @@
 # 1. 시스템 개요  
 전자식 차일드 락 시스템은 후석 도어의 개방 제어를 전자적으로 수행하며, 정상 주행, 정차, 위험 감지(SEA), 전원 상실 등 다양한 차량 상태에서 안전하고 일관된 도어 제어 동작을 보장한다.
 
-# 2. Use Case Description
+# 2. Use Case Diagram / Description
+
+## Usecase Diagram
+<img width="812" height="602" alt="image" src="https://github.com/user-attachments/assets/2a5a5177-ceca-462c-b058-a8f5b42ad4dd" />
+
 
 ## UC-1. Set Electronic Child Lock On/Off  
 
