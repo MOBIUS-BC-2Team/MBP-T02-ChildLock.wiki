@@ -55,8 +55,8 @@ href 적용 방법
 <div markdown="1">
 
 - 김동찬
-- 박소희
-- 윤영태
-- 이여규
+- [박소희](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/4%EC%A3%BC%EC%B0%A8_%EB%B0%95%EC%86%8C%ED%9D%AC_FMEA-%EB%B6%84%EC%84%9D)
+- [윤영태](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/4%EC%A3%BC%EC%B0%A8_%EC%9C%A4%EC%98%81%ED%83%9C_FMEA-%EB%B6%84%EC%84%9D)
+- [이여규](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/Week4_Safety_Analysis_FMEA_UC03_leeyeogyu)
 </div>
 </details>
