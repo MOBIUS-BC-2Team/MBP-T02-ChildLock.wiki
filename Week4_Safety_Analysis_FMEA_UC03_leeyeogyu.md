@@ -16,9 +16,4 @@ ISO 26262 기능 안전 표준에 따라, UC-03 기능 수행 중 발생할 수 
 ### 3. FMEA 반영 Sequence Diagram
 센서 오류 상황(Failure Mode) 발생 시, 시스템이 안전 상태로 전이되는 Alternative Flow를 포함하여 시퀀스 다이어그램을 새롭게 업데이트했습니다.
 
-![UC03 FMEA 시퀀스 다이어그램](여기에_복사한_UC03_FMEA_이미지주소_붙여넣기)
-
-### 3. FMEA 반영 Sequence Diagram
-센서 오류 상황(Failure Mode) 발생 시, 시스템이 안전 상태로 전이되는 Alternative Flow를 포함하여 시퀀스 다이어그램을 업데이트했습니다.
-
 https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/blob/main/doc/uml_diagram/UC03_FMEA_Sequence_%EC%9D%B4%EC%97%AC%EA%B7%9C.png?raw=true
