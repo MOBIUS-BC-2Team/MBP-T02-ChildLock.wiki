@@ -16,6 +16,9 @@ href 적용 방법
 ### 2주차 과제
 [[SwRS(Software Requirement Specification)|SwRS(Software Requirement Specification)]]
 
+### 4주차 과제
+[[SwRS(Software Requirement Specification, FMEA)|SwRS(Software Requirement Specification, FMEA)]]
+
 ### 주차 별 개인 자료 조사
 
 <details>
