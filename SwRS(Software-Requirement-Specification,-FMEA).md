@@ -107,8 +107,7 @@
 ## UC-2. 후석 도어 개방 제어
 
 ### Sequence Diagram
-<img width="788" height="1853" alt="image" src="https://github.com/user-attachments/assets/8584c0f5-b079-4f81-ae48-3a4ed49ec500" />
-
+<img width="788" height="1853" alt="UC02_FMEA_Sequence_Diagram" src="https://github.com/user-attachments/assets/b47e6ee6-fcd7-4a26-ae0f-81ceb173f896" />
 
 ### Trigger  
 후석 탑승자가 내부 도어 손잡이를 당긴다.  
