@@ -63,3 +63,14 @@ href 적용 방법
 - [이여규](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/Week4_Safety_Analysis_FMEA_UC03_leeyeogyu)
 </div>
 </details>
+</details>
+<details>
+<summary> 5주차 </summary>
+<div markdown="1">
+
+- 김동찬
+- 박소희
+- 윤영태
+- 이여규
+</div>
+</details>
