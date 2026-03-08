@@ -19,6 +19,9 @@ href 적용 방법
 ### 4주차 과제
 [[SwRS(Software Requirement Specification, FMEA)|SwRS(Software Requirement Specification, FMEA)]]
 
+### 5주차 과제
+[[SwDD_Software Detailed Design|SwDD_Software Detailed Design]]
+
 ### 주차 별 개인 자료 조사
 
 <details>
