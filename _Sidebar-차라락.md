@@ -69,7 +69,7 @@ href 적용 방법
 <div markdown="1">
 
 - 김동찬
-- 박소희
+- [박소희](https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/5%EC%A3%BC%EC%B0%A8_%EB%B0%95%EC%86%8C%ED%9D%AC_SwDD_Software-Detailed-Design)
 - 윤영태
 - 이여규
 </div>
