@@ -1,3 +1,35 @@
+## UC-1
+
+### 함수 구성
+---
+#### 입력값
+
+| 입력값 | 설명 |
+|---|---|
+| `doorId` | 대상 도어 식별자 (`RL` / `RR`) |
+| `toggleRequest` | 운전자의 차일드 락 변경 요청 |
+| `accState` | ACC 상태 (`ON` / `OFF`) |
+| `vehicleSpeed` | 차량 속도 |
+| `isCrashDetected` | 충돌 감지 여부 |
+| `isPowerLoss` | 전원 불안정 또는 전원 손실 여부 |
+| `seaStatus` | 후방 접근 감지 상태 (`Safe` / `Risk`) |
+| `currentChildLockState` | 현재 차일드 락 상태 |
+| `driverReconfirm` | 위험 경고 후 운전자 재확인 여부 |
+| `applyResult` | 도어 ECU/Actuator 적용 결과 (`Success` / `Fail` / `Timeout`) |
+
+#### 출력값
+
+| 출력값 | 설명 |
+|---|---|
+| `targetChildLockState` | 변경 대상 차일드 락 상태 (`ON` / `OFF`) |
+| `setChildLockCommand` | 도어 ECU로 전달되는 차일드 락 설정 명령 |
+| `updatedChildLockState` | 최종 반영된 차일드 락 상태 |
+| `displayMessage` | HMI에 표시되는 안내/경고/실패 메시지 |
+| `statusUpdate` | 디스플레이로 전달되는 상태 갱신 정보 |
+| `keepCurrentState` | 조건 미충족, 취소, 실패 시 기존 상태 유지 여부 |
+| `faultStatus` | 도어 장치 오류 또는 응답 없음 등의 예외 상태 정보 |
+
+
 ## UC-2 controlRearPassengerDoor
 후석 탑승자가 내부 손잡이를 당겨 도어 개방을 시도하면, 시스템은 차일드 락 및 차량 상태를 확인하여 개방을 허용하거나 차단하는 기능  
 
