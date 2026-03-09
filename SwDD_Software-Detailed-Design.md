@@ -1,4 +1,4 @@
-## UC-3 controlRearPassengerDoor
+## UC-2 controlRearPassengerDoor
 후석 탑승자가 내부 손잡이를 당겨 도어 개방을 시도하면, 시스템은 차일드 락 및 차량 상태를 확인하여 개방을 허용하거나 차단하는 기능  
 
 ### 함수 구성
@@ -21,6 +21,27 @@
 ### FlowChart
 <img width="517" height="1393" alt="image" src="https://github.com/user-attachments/assets/09296303-fafc-48bf-a643-17234a8e0a97" />
 
+
+## UC-3 safeExitAssist
+차량이 정차한 상태에서 탑승자가 하차를 시도할 때, 후측방에서 접근하는 위험 요소인 시속 6km 이상을 감지하거나 센서 오류가 발생한 경우, 도어 잠금을 강제로 유지하여 사고를 예방하는 것을 목적으로 하는 기능
+
+### 함수 구성
+---
+#### 입력값
+|Function|Description|
+|--|--|
+|detectUnlockRequest|탑승자의 도어 잠금 해제 요청 감지|
+|getRadarObjectSpeed|후측방 접근 객체의 속도 데이터 수신|
+|checkRadarStatus|레이더 센서 통신 상태 및 정상 작동 여부 확인|
+
+#### 출력값
+|Function|Description|
+|--|--|
+|controlDoorLatch|도어 래치 잠금 유지 또는 해제 제어 명령|
+|triggerHMIWarning|클러스터 및 스피커 경고 알림 및 에러 팝업 출력|
+
+### FlowChart
+<img width="720" height="1107" alt="image" src="https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/blob/main/doc/uml_diagram/UC03_FlowChart.png?raw=true" />
 
 
 ## UC-5 emergencyGuidanceIfPowerLoss
