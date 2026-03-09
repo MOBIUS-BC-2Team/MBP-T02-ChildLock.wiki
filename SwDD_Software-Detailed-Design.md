@@ -29,7 +29,7 @@
 | `keepCurrentState` | 조건 미충족, 취소, 실패 시 기존 상태 유지 여부 |
 | `faultStatus` | 도어 장치 오류 또는 응답 없음 등의 예외 상태 정보 |
 
-### FlowChar
+### FlowChart
 <img width="720" height="1107" alt="image" src= "https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/blob/main/doc/uml_diagram/UC01_Flowchart.png" />
 
 ## UC-2 controlRearPassengerDoor
