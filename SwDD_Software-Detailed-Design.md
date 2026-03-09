@@ -29,6 +29,8 @@
 | `keepCurrentState` | 조건 미충족, 취소, 실패 시 기존 상태 유지 여부 |
 | `faultStatus` | 도어 장치 오류 또는 응답 없음 등의 예외 상태 정보 |
 
+### FlowChar
+<img width="720" height="1107" alt="image" src= "https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/blob/main/doc/uml_diagram/UC01_Flowchart.png" />
 
 ## UC-2 controlRearPassengerDoor
 후석 탑승자가 내부 손잡이를 당겨 도어 개방을 시도하면, 시스템은 차일드 락 및 차량 상태를 확인하여 개방을 허용하거나 차단하는 기능  
