@@ -23,7 +23,7 @@ href 적용 방법
 [[SwDD_Software Detailed Design|SwDD_Software Detailed Design]]
 
 ### 7주차 과제
-[[PBL] 7주차 과제 : 요구사항 기반 테스트 케이스 생성]
+[Test Cases]
 
 ### 주차 별 개인 자료 조사
 
