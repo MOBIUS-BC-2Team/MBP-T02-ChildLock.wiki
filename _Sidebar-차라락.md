@@ -23,7 +23,7 @@ href 적용 방법
 [[SwDD_Software Detailed Design|SwDD_Software Detailed Design]]
 
 ### 7주차 과제
-[Test Cases|Test Cases]
+[[Test Cases|Test Cases]]
 
 ### 주차 별 개인 자료 조사
 
