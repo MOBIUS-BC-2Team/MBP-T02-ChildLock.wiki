@@ -23,7 +23,7 @@ href 적용 방법
 [[SwDD_Software Detailed Design|SwDD_Software Detailed Design]]
 
 ### 7주차 과제
-[[PBL] 7주차 과제: 요구사항 기반 테스트 케이스 생성] https://github.com/MOBIUS-BC-2Team/MBP-T02-ChildLock/wiki/7%EC%A3%BC%EC%B0%A8-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EA%B8%B0%EB%B0%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BC%80%EC%9D%B4%EC%8A%A4-(ReqTest)
+[[PBL] 7주차 과제 : 요구사항 기반 테스트 케이스 생성]
 
 ### 주차 별 개인 자료 조사
 
