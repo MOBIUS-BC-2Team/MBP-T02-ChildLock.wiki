@@ -1,6 +1,6 @@
 # ChildLock Development Wiki
 
-전자식 차일드락 시스템 개발 위키 메인 페이지입니다.  
+전자식 차일드락 시스템 개발 위키 메인 페이지입니다.
 
 ## Benchmark
 - [[System_Benchmark_and_Analysys|System Benchmark and Analysis]]
