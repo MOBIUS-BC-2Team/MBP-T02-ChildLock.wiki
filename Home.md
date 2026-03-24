@@ -6,12 +6,12 @@
 - [[System Benchmark and Analysys|System_Benchmark_and_Analysys]]
 
 ## Software Requirement
-- [[SwRS(Software-Requirement-Specification)|SwRS (Software Requirement Specification)]]
-- [[SwRS(Software-Requirement-Specification,-FMEA)|SwRS (Software Requirement Specification, FMEA)]]
-- [[SwDD_Software-Detailed-Design|SwDD (Software Detailed Design)]]
+- [[SwRS(Software Requirement Specification)|SwRS(Software Requirement Specification)]]
+- [[SwRS(Software Requirement Specification, FMEA)|SwRS(Software Requirement Specification, FMEA)]]
+- [[SwDD(Software Detailed Design)|SwDD_Software Detailed Design]]
 
 ## Test Case
 - [[Test-Cases|Test Cases]]
 
 ## Other Reserch
-- [[GitHub_Feature_Research|GitHub Feature Research]]
+- [[GitHub Feature Research|GitHub_Feature_Research]]
