@@ -3,8 +3,7 @@
 전자식 차일드락 시스템 개발 위키 메인 페이지입니다.
 
 ## Benchmark
-- [[System_Benchmark_and_Analysys|System Benchmark and Analysis]]
-- [[GitHub_Feature_Research|GitHub Feature Research]]
+- [[System Benchmark and Analysys|System_Benchmark_and_Analysys]]
 
 ## Software Requirement
 - [[SwRS(Software-Requirement-Specification)|SwRS (Software Requirement Specification)]]
@@ -13,3 +12,6 @@
 
 ## Test Case
 - [[Test-Cases|Test Cases]]
+
+## Other Reserch
+- [[GitHub_Feature_Research|GitHub Feature Research]]
