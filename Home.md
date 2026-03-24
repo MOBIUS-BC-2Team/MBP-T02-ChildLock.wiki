@@ -11,7 +11,7 @@
 - [[SwDD(Software Detailed Design)|SwDD_Software Detailed Design]]
 
 ## Test Case
-- [[Test-Cases|Test Cases]]
+- [[Test Cases|Test Cases]]
 
 ## Other Reserch
 - [[GitHub Feature Research|GitHub_Feature_Research]]
