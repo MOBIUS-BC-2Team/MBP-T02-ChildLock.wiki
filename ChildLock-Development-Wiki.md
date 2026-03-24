@@ -1,4 +1,15 @@
-New Page로 개인 페이지 만들어서 올리면 됩니다.  
-개인 페이지 작성 이후 SideBar 편집을 하면 됩니다.  
-SideBar 편집 방법은 편집 들어가면 주석으로 남겨놓았습니다.  
-아니면 [여기](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content)로 가보시면 자세한 편집 방법이 나옵니다.
+# ChildLock Development Wiki
+
+전자식 차일드락 시스템 개발 위키 메인 페이지입니다.  
+
+## Benchmark
+- [[System_Benchmark_and_Analysys|System Benchmark and Analysis]]
+- [[GitHub_Feature_Research|GitHub Feature Research]]
+
+## Software Requirement
+- [[SwRS(Software-Requirement-Specification)|SwRS (Software Requirement Specification)]]
+- [[SwRS(Software-Requirement-Specification,-FMEA)|SwRS (Software Requirement Specification, FMEA)]]
+- [[SwDD_Software-Detailed-Design|SwDD (Software Detailed Design)]]
+
+## Test Case
+- [[Test-Cases|Test Cases]]
