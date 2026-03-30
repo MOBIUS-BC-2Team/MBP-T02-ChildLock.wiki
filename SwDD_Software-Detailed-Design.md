@@ -38,7 +38,7 @@
 ### 함수 구성
 ---
 #### 입력값
-|Function|Description|
+|입력값|Description|
 |--|--|
 |isHandlePulled|내부 도어 손잡이 입력|
 |isSafetyValid|차량 안전 조건 충족 여부|
@@ -48,7 +48,7 @@
 |isChildLockActive|전자식 차일드락 시스템 상태|
 
 #### 출력값
-|Function|Description|
+|출력값 |Description|
 |--|--|
 |doorOpenStatus|도어 개방 상태|
 
